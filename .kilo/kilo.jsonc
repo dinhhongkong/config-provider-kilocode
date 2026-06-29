@@ -1,0 +1,44 @@
+{
+  "$schema": "https://app.kilo.ai/config.json",
+  "provider": {
+    "openrouter": {
+      "models": {
+        "deepseek/deepseek-v4-pro": {
+          "options": {
+            "provider": {
+              "only": ["deepseek"] 
+            }
+          }
+        },
+        "minimax/minimax-m3": {
+          "options": {
+            "provider": {
+              "only": ["minimax/fp8"] 
+            }
+          }
+        },
+        "z-ai/glm-5.2": {
+          "options": {
+            "provider": {
+              "only": ["gmicloud/fp8"] 
+            }
+          }
+        },
+        "qwen/qwen3.7-max": {
+          "options": {
+            "provider": {
+              "only": ["alibaba"] 
+            }
+          }
+        },
+        "deepseek/deepseek-v4-flash": {
+          "options": {
+            "provider": {
+              "only": ["gmicloud/fp8"] 
+            }
+          }
+        }
+      }
+    }
+  }
+}
